@@ -1,4 +1,4 @@
-## SQL Exam. Module 2
+## SQL Exam. Module 2. For testing Git
 1. select * from company
 where status = 'closed';
 2. select funding_total
